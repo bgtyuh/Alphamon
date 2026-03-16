@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-03-14T12:56:58",
+  "status": "completed",
+  "stop_reason": "completed_target_episodes",
+  "runtime_error": null,
+  "episodes_target": 20,
+  "episodes_completed": 20,
+  "total_steps": 1484,
+  "overall_win_rate": 65.0,
+  "last_running_win_rate": 60.0,
+  "duration_seconds": 169.10895099999993,
+  "throughput_eps": 0.11826695087239947,
+  "throughput_steps": 8.77540775473204,
+  "env_failure_rate": 0.0,
+  "env": {
+    "requested": 4,
+    "min_required_active": 1,
+    "avg_active": 4.0,
+    "min_active_observed": 4,
+    "dropped_total": 0,
+    "dropped_due_step_failures": 0,
+    "dropped_due_reset_failures": 0,
+    "init_failures_total": 0,
+    "step_failures_total": 0,
+    "reset_failures_total": 0
+  },
+  "paths": {
+    "run_dir": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408",
+    "metrics_csv": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\metrics.csv",
+    "checkpoints_dir": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\checkpoints",
+    "config_effective": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\config_effective.json",
+    "final_checkpoint": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\checkpoints\\final_policy.pt",
+    "evaluation_report": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\evaluation_report.json",
+    "run_summary": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\run_summary.json"
+  },
+  "promotion": {
+    "promoted_label": "final",
+    "promoted_checkpoint": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\checkpoints\\final_policy.pt",
+    "error": null
+  }
+}

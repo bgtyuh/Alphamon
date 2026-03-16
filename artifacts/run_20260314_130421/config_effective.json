@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-03-14T13:04:21",
+  "project_root": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon",
+  "run_dir": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_130421",
+  "resolved_artifacts_dir": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts",
+  "resolved_showdown_dir": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\showdown_server\\pokemon-showdown",
+  "required_active_envs": 1,
+  "config": {
+    "learning_rate": 0.001,
+    "gamma": 0.99,
+    "epsilon": 1.0,
+    "epsilon_min": 0.05,
+    "epsilon_decay": 0.995,
+    "replay_buffer_size": 50000,
+    "batch_size": 64,
+    "num_episodes": 20,
+    "hidden_dim": 128,
+    "target_update_interval": 250,
+    "warmup_steps": 250,
+    "train_every": 4,
+    "seed": 42,
+    "print_every": 10,
+    "num_envs": 4,
+    "min_active_envs": 1,
+    "max_step_failures_per_env": 5,
+    "max_reset_failures_per_env": 3,
+    "max_init_failures": 8,
+    "artifacts_dir": "artifacts",
+    "checkpoint_every": 5,
+    "save_best_checkpoint": true,
+    "enable_promotion_eval": true,
+    "promotion_eval_episodes": 100,
+    "promotion_eval_seeds": [
+      11,
+      29,
+      47
+    ],
+    "promotion_max_win_rate_std": 10.0,
+    "promotion_min_win_rate_delta": 0.0,
+    "battle_format": "gen9randombattle",
+    "auto_start_server": false,
+    "showdown_dir": "showdown_server/pokemon-showdown",
+    "showdown_start_command": [
+      "node",
+      "pokemon-showdown",
+      "start",
+      "--no-security"
+    ],
+    "server_startup_wait_seconds": 8.0
+  }
+}

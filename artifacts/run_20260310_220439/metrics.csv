@@ -1,0 +1,2 @@
+episode,episode_reward,won,epsilon,episode_avg_loss,running_win_rate,total_steps
+1,155.000000,1,0.995000,2.974056,100.000000,307

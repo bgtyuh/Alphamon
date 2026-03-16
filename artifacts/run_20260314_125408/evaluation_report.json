@@ -1,0 +1,86 @@
+{
+  "run_dir": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408",
+  "generated_at": "2026-03-14T12:58:36",
+  "battle_format": "gen9randombattle",
+  "episodes_per_seed": 20,
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "promotion_rule": {
+    "best_must_be_stable": true,
+    "max_win_rate_std": 10.0,
+    "min_win_rate_delta": 0.0
+  },
+  "checkpoints": {
+    "best": {
+      "runs": [
+        {
+          "seed": 11,
+          "episodes": 20,
+          "win_rate": 45.0,
+          "avg_reward": -382.55,
+          "checkpoint": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\checkpoints\\best_policy.pt"
+        },
+        {
+          "seed": 29,
+          "episodes": 20,
+          "win_rate": 10.0,
+          "avg_reward": -424.4,
+          "checkpoint": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\checkpoints\\best_policy.pt"
+        },
+        {
+          "seed": 47,
+          "episodes": 20,
+          "win_rate": 30.0,
+          "avg_reward": -536.5,
+          "checkpoint": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\checkpoints\\best_policy.pt"
+        }
+      ],
+      "num_seeds": 3,
+      "win_rate_mean": 28.333333333333332,
+      "win_rate_std": 14.337208778404378,
+      "avg_reward_mean": -447.81666666666666,
+      "avg_reward_std": 64.99438864667898,
+      "checkpoint_path": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\checkpoints\\best_policy.pt"
+    },
+    "final": {
+      "runs": [
+        {
+          "seed": 11,
+          "episodes": 20,
+          "win_rate": 25.0,
+          "avg_reward": -241.6,
+          "checkpoint": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\checkpoints\\final_policy.pt"
+        },
+        {
+          "seed": 29,
+          "episodes": 20,
+          "win_rate": 25.0,
+          "avg_reward": -205.5,
+          "checkpoint": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\checkpoints\\final_policy.pt"
+        },
+        {
+          "seed": 47,
+          "episodes": 20,
+          "win_rate": 45.0,
+          "avg_reward": -297.0,
+          "checkpoint": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\checkpoints\\final_policy.pt"
+        }
+      ],
+      "num_seeds": 3,
+      "win_rate_mean": 31.666666666666668,
+      "win_rate_std": 9.428090415820632,
+      "avg_reward_mean": -248.03333333333333,
+      "avg_reward_std": 37.63069078410452,
+      "checkpoint_path": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\checkpoints\\final_policy.pt"
+    }
+  },
+  "promotion": {
+    "promoted_label": "final",
+    "promoted_checkpoint": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\checkpoints\\final_policy.pt",
+    "reason": "best_unstable_fallback_to_final"
+  },
+  "report_path": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125408\\evaluation_report.json"
+}

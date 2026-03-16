@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-03-14T12:53:55",
+  "status": "stopped_early",
+  "stop_reason": "init_env_unavailable",
+  "runtime_error": "No environment could be initialized. Is Showdown running?",
+  "episodes_target": 20,
+  "episodes_completed": 0,
+  "total_steps": 0,
+  "overall_win_rate": 0.0,
+  "last_running_win_rate": 0.0,
+  "duration_seconds": 60.02735770000004,
+  "throughput_eps": 0.0,
+  "throughput_steps": 0.0,
+  "env_failure_rate": 0.0,
+  "env": {
+    "requested": 4,
+    "min_required_active": 1,
+    "avg_active": 0.0,
+    "min_active_observed": 0,
+    "dropped_total": 0,
+    "dropped_due_step_failures": 0,
+    "dropped_due_reset_failures": 0,
+    "init_failures_total": 4,
+    "step_failures_total": 0,
+    "reset_failures_total": 0
+  },
+  "paths": {
+    "run_dir": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125255",
+    "metrics_csv": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125255\\metrics.csv",
+    "checkpoints_dir": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125255\\checkpoints",
+    "config_effective": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125255\\config_effective.json",
+    "final_checkpoint": null,
+    "evaluation_report": null,
+    "run_summary": "C:\\Users\\zaidi\\Documents\\Projets Perso\\GitHub Sync\\Alphamon\\artifacts\\run_20260314_125255\\run_summary.json"
+  },
+  "promotion": {
+    "promoted_label": null,
+    "promoted_checkpoint": null,
+    "error": null
+  }
+}

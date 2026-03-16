@@ -1,0 +1,5 @@
+poke-env>=0.8.4
+torch
+numpy
+gymnasium
+tqdm

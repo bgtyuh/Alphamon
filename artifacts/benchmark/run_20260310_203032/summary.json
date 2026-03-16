@@ -1,0 +1,110 @@
+[
+  {
+    "num_envs": 4,
+    "train_every": 2,
+    "hidden_dim": 128,
+    "warmup_steps": 250,
+    "episodes": 120,
+    "throughput_eps": 0.26,
+    "win_rate": 62.5,
+    "wall_seconds": 471.4592216000019,
+    "return_code": 0,
+    "output_log": "run_env4_te2_h128.log"
+  },
+  {
+    "num_envs": 4,
+    "train_every": 4,
+    "hidden_dim": 128,
+    "warmup_steps": 250,
+    "episodes": 120,
+    "throughput_eps": 4.73,
+    "win_rate": 58.33,
+    "wall_seconds": 31.3736510000017,
+    "return_code": 0,
+    "output_log": "run_env4_te4_h128.log"
+  },
+  {
+    "num_envs": 4,
+    "train_every": 8,
+    "hidden_dim": 128,
+    "warmup_steps": 250,
+    "episodes": 120,
+    "throughput_eps": 5.82,
+    "win_rate": 57.5,
+    "wall_seconds": 26.061558699999296,
+    "return_code": 0,
+    "output_log": "run_env4_te8_h128.log"
+  },
+  {
+    "num_envs": 8,
+    "train_every": 2,
+    "hidden_dim": 128,
+    "warmup_steps": 250,
+    "episodes": 120,
+    "throughput_eps": 5.24,
+    "win_rate": 60.0,
+    "wall_seconds": 28.27229140000418,
+    "return_code": 0,
+    "output_log": "run_env8_te2_h128.log"
+  },
+  {
+    "num_envs": 8,
+    "train_every": 4,
+    "hidden_dim": 128,
+    "warmup_steps": 250,
+    "episodes": 120,
+    "throughput_eps": 5.42,
+    "win_rate": 60.0,
+    "wall_seconds": 27.523703300001216,
+    "return_code": 0,
+    "output_log": "run_env8_te4_h128.log"
+  },
+  {
+    "num_envs": 8,
+    "train_every": 8,
+    "hidden_dim": 128,
+    "warmup_steps": 250,
+    "episodes": 120,
+    "throughput_eps": 3.77,
+    "win_rate": 58.33,
+    "wall_seconds": 37.56784809999954,
+    "return_code": 0,
+    "output_log": "run_env8_te8_h128.log"
+  },
+  {
+    "num_envs": 12,
+    "train_every": 2,
+    "hidden_dim": 128,
+    "warmup_steps": 250,
+    "episodes": 120,
+    "throughput_eps": 2.25,
+    "win_rate": 57.5,
+    "wall_seconds": 61.10339080000267,
+    "return_code": 0,
+    "output_log": "run_env12_te2_h128.log"
+  },
+  {
+    "num_envs": 12,
+    "train_every": 4,
+    "hidden_dim": 128,
+    "warmup_steps": 250,
+    "episodes": 120,
+    "throughput_eps": 5.05,
+    "win_rate": 72.5,
+    "wall_seconds": 31.47464729999774,
+    "return_code": 0,
+    "output_log": "run_env12_te4_h128.log"
+  },
+  {
+    "num_envs": 12,
+    "train_every": 8,
+    "hidden_dim": 128,
+    "warmup_steps": 250,
+    "episodes": 120,
+    "throughput_eps": 3.59,
+    "win_rate": 54.17,
+    "wall_seconds": 41.18317240000033,
+    "return_code": 0,
+    "output_log": "run_env12_te8_h128.log"
+  }
+]
